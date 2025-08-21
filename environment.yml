@@ -1,0 +1,29 @@
+name: chipseq-smk
+channel_priority: true
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # Snakemake
+  - snakemake-minimal >=8.4.4
+  - jinja2
+  - graphviz
+  - pytest
+  - snakefmt
+  - nextflow
+  - openjdk
+  - mamba
+  - pip
+  - pip:
+      - snakemake-storage-plugin-http
+      - igv-notebook
+  # biostars
+  # Jupyter
+  - jupyter
+  - jupyterlab_code_formatter
+  - r-irkernel
+  # ChIP-seq
+  - bedtools
+  - meme
+  - imagemagick
+  - samtools

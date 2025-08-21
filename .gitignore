@@ -1,0 +1,17 @@
+.DS_Store
+.idea
+*.log
+tmp/
+
+/.snakemake
+
+.nextflow*
+work/
+data/
+results/
+
+# Project
+reads/
+refs/
+
+*.tar.gz
